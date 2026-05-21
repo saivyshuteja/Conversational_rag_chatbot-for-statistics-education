@@ -1,0 +1,1 @@
+A powerful Conversational RAG (Retrieval-Augmented Generation) Chatbot built using LangChain, Streamlit, Chroma, Ollama, and Groq that allows users to upload Statistical Learning PDFs and ask contextual questions with multi-model comparison and evaluation metrics.
